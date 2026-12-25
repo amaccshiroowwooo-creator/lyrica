@@ -1,11 +1,13 @@
-## Lyrica v1.0.4
+## Lyrica v1.0.5
 
-Download **Lyrica-1.0.4.apk** below, or update in-app: Setup → Check for Updates.
+Download **Lyrica-1.0.5.apk** below, or update in-app: Setup → Check for Updates.
 
 ### What's new
-- **YT Music button on every Spotify song** — in Liked Songs and every playlist, tap **▶ YT Music** and Lyrica searches that exact song (title + artist + "official audio") on YouTube Music, where the full song plays free (may have ads). Lyrica does not download it. Tapping the song itself still plays the 30s preview in Lyrica.
-- **Copy tracklist** — playlist header button copies the whole playlist as a numbered "Title — Artist" list to your clipboard.
-- **YT Music queue** — work through a playlist song by song: opened songs get a ✓, progress shows (e.g. 3/20 opened), **Next unopened** opens the next song's YT Music search, marks are remembered per playlist, and there's a reset button.
-- **Now playing** also gets a **Search on YT Music** button for Spotify songs (hidden for local files, which already play full).
+- **No more Spotify login / Client ID / developer dashboard** — that whole setup screen is gone.
+- **Paste a Spotify playlist link** (home screen or My Library) → **Import Playlist** → songs appear in Lyrica. Album and song links work too, plus share text, `spotify:` URIs, and `spotify.link` short links. There's a **Paste** button for your clipboard.
+- Playlist must be **public** (anyone with the link): in Spotify, playlist → ⋯ → Share → Copy link. Private playlists show a plain "make sure it's public" message.
+- Saved playlists can be **refreshed** (↻) and **deleted** (🗑); re-pasting the same link updates it and keeps your YT Music queue marks. Playlists/Liked Songs saved by earlier versions are kept.
+- Spotify's public embed shows at most the **first 100 songs** — Lyrica says so honestly when a playlist hits that limit.
+- Everything else stays: **▶ YT Music** per song, **Copy tracklist**, **YT Music queue**, 30s previews, local MP3 full playback + synced lyrics.
 
-Installs over v1.0.3 (same signer), settings and library kept.
+Installs over v1.0.4 (same signer), saved library kept. Old login tokens are wiped.

@@ -1,12 +1,12 @@
 {
-  "version": "1.0.4",
-  "versionCode": 5,
-  "file": "Lyrica-1.0.4.apk",
-  "size": 737997,
-  "sha256": "82cad1b659253870a163d7923477706b3005bbd6c6c1737f681e2e7d697b7401",
+  "version": "1.0.5",
+  "versionCode": 6,
+  "file": "Lyrica-1.0.5.apk",
+  "size": 733901,
+  "sha256": "b6592e94820eb3ecb1e1a4b074ddace6ef9d3a86d32888e042e6be56c2451e87",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "YT Music: search any playlist song on YouTube Music for the full song (free), Copy tracklist, YT Music queue with progress. No downloading."
+  "notes": "No more Spotify login/Client ID \u2014 just paste a public Spotify playlist link to import. YT Music queue, previews, local MP3s unchanged."
 }
