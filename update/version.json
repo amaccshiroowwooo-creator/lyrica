@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
-  "versionCode": 3,
-  "file": "Lyrica-1.0.2.apk",
+  "version": "1.0.3",
+  "versionCode": 4,
+  "file": "Lyrica-1.0.3.apk",
   "size": 733901,
-  "sha256": "5ecf6678dc3ce7dc86415b044440042797d206897a488312c292638c9b6bac59",
+  "sha256": "7acc7edf036ef99b1c9d93af0c1160a279f8a780c2b6394cb3e6c67237fa0a0e",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "Login loop fixed + import Spotify library into Lyrica (previews) + local music files play full. Never opens Spotify."
+  "notes": "Spotify 403 fix: exact error shown + allowlist fix steps + Reconnect. Fully responsive any screen size."
 }
