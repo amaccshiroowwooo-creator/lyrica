@@ -3,9 +3,9 @@
 Music library app with a glass lyric UI. **No login, no setup** — paste a
 public Spotify playlist (or album/song) link and its songs appear in
 Lyrica, saved on-device. **Press any song and stay on the lyrics
-screen:** the full song plays inside Lyrica in a visible 16:9 mini player
+screen:** the full song plays inside Lyrica in a tiny 168x95 mini player
 (free, may have ads); Lyrica does not download it. The first time for a
-song, tap the first result once in the compact picker sheet — after
+song, tap the first result once in the compact picker sheet (or use **Prepare playlist** to match a whole playlist upfront, one tap per song, then every press is instant) — after
 that, pressing the song plays it automatically with moving lyrics.
 There are no preview buttons: tapping a song always means the FULL
 song. Local MP3/audio files you add from your phone also play full

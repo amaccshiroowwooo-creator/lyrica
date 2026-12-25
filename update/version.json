@@ -1,12 +1,12 @@
 {
-  "version": "1.0.8",
-  "versionCode": 9,
-  "file": "Lyrica-1.0.8.apk",
+  "version": "1.0.9",
+  "versionCode": 10,
+  "file": "Lyrica-1.0.9.apk",
   "size": 770765,
-  "sha256": "1c10dba6cd45f25d9eb76cdf7c5dc1742db689f80dd118de81b080e66450eb5f",
+  "sha256": "f6e8ae1d1a2dd36845aff17081b8378541ab92adf527edd7dd3de3e9316ed995",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "FULL song only: preview buttons removed. Visible 16:9 mini player inside Lyrica, lyrics in front and no longer jumping/overlapping. First press pick once, then automatic. Playlist header clipping fixed."
+  "notes": "Audio-first: tiny 168x95 mini player, smaller picker sheet with no clipped buttons, and Prepare playlist to match every song upfront so presses play instantly with lyrics."
 }
