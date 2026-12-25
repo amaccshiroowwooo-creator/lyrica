@@ -1,25 +1,18 @@
-## Lyrica v1.0.7
+## Lyrica v1.0.8
 
-Download **Lyrica-1.0.7.apk** below, or update in-app: Setup, then Check for Updates.
+Download **Lyrica-1.0.8.apk** below, or update in-app: Setup, then Check for Updates.
 
-### Fixed: no audio / leaving Lyrica on every press
-- **Press a song and stay on the lyrics screen.** The full song now plays inside Lyrica in a small player — you are never taken to another app when you press a song.
-- **First time for a song:** a compact picker sheet opens over the lyrics. Tap the first result once; the sheet shrinks to a small floating player, the lyrics come back, and the music keeps playing. Lyrica remembers your pick, so **every later press of that song plays automatically** in the mini player with moving lyrics — no picker, no leaving Lyrica.
-- Wrong version picked? Expand the mini player and tap **Change** to pick again.
-- Play/pause and next/previous on the lyrics screen control the player and lyrics sync. The mini player can be expanded or closed; closing stops the music and the lyrics timer together.
-- **Demo trap fixed:** demo is clearly labeled "DEMO — no audio" everywhere, and pressing Play full song in demo runs the real full-song flow on the lyrics screen instead of silently showing a fake playing state. "Exit demo" now only appears while you are actually in demo.
+### Fixed: FULL song audio in the mini player, no preview buttons
+- **All preview buttons and labels are removed.** Every song row now has one action: tap the song (or FULL) and the FULL song plays in Lyrica. The tap-a-song setting is gone because there is only one behavior.
+- **New full-song engine:** the first press for a song opens a picker sheet with search results inside Lyrica. Tapping a result is intercepted and swapped straight into the official embed player in a **visible 16:9 mini player** (draggable, Expand / Change / Close) while the lyrics interface stays the main screen. The previous hidden-player approach could stay silent; the player is now always visible while it plays.
+- **Later presses are automatic:** Lyrica remembers the version you picked, so pressing the same song again loads the embed mini player directly — no picker, no leaving Lyrica.
+- If a picked version cannot play embedded, Lyrica forgets it, says so, and reopens the picker so you can choose another result.
+- Lyrics sync now aligns when the player actually reports playing, pauses when the player pauses, and auto-next still advances the queue when a song ends.
+- **Lyrics no longer jump or overlap:** one monotonic position source (the embed player's own reported time when available) drives lyrics, progress, and the clock — backward/jittery reports freeze the display instead of jumping back, the active line only moves forward, all lines share one size so nothing overlaps, and only one scroll animation runs at a time.
+- **Playlist header fixed:** Refresh / Delete buttons are no longer clipped at the top on tablet landscape.
 
-### New features
-- **Search my library:** instant search across all your imported playlists, Liked Songs, and local files, with a clear button. Results behave exactly like playlist songs.
-- **Favorites:** tap the heart on any song or in the player; favorites collect in My Library.
-- **Recently Played:** your last 30 played songs, most recent first (clear it in Setup).
-- **Lyrics focus mode:** fullscreen giant moving lyrics — tap the focus button, tap lyrics to show controls, X to exit. Lyrics text size slider in Setup.
-- **Lyrics cache:** lyrics you open are cached on-device for instant, offline reopening (clear in Setup).
-- **Sleep timer:** 5/10/15/30/60 minutes in Playback settings, with countdown; pauses playback and lyrics when it ends.
-- **Auto-next:** when a full song ends, the next queue song starts through the same in-Lyrica flow (toggle in Playback settings; respects shuffle/repeat).
+Everything else stays: paste a public Spotify playlist link (no login, first 100 songs), local files full in Lyrica, moving synced lyrics, search, Favorites, Recently Played, lyrics focus mode, lyrics cache, sleep timer, auto-next, adjustable theme color, beat waveform, adjustable speed/seek/volume for in-Lyrica audio.
 
-Everything from before stays: paste a public Spotify playlist link (no login, first 100 songs), 30s previews and your own local files play inside Lyrica, moving synced lyrics, adjustable theme color, beat waveform, adjustable speed/seek/volume.
+Lyrica does not download songs, extract streams, or block ads; full songs play in the official embed player inside Lyrica and may have ads. A first press per song needs one tap on a result; repeats are automatic.
 
-Lyrica does not download songs, extract streams, or block ads; full songs play in the official player inside Lyrica and may have ads. A first press per song needs one tap on the result; repeats are automatic.
-
-Installs over v1.0.6 (same signer), saved library and settings kept.
+Installs over v1.0.7 (same signer), saved library, settings, and remembered song picks kept.

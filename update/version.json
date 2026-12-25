@@ -1,12 +1,12 @@
 {
-  "version": "1.0.7",
-  "versionCode": 8,
-  "file": "Lyrica-1.0.7.apk",
-  "size": 766669,
-  "sha256": "71108fa41bf4597a10dc0be9bc897703b75b5a0bf0346a1d12b92fe6143c9835",
+  "version": "1.0.8",
+  "versionCode": 9,
+  "file": "Lyrica-1.0.8.apk",
+  "size": 770765,
+  "sha256": "1c10dba6cd45f25d9eb76cdf7c5dc1742db689f80dd118de81b080e66450eb5f",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "Full songs now play inside Lyrica on the lyrics screen: first press pick once, then automatic mini player. Demo no-audio trap fixed. New: library search, Favorites, Recently Played, lyrics focus mode + text size, lyrics cache, sleep timer, auto-next."
+  "notes": "FULL song only: preview buttons removed. Visible 16:9 mini player inside Lyrica, lyrics in front and no longer jumping/overlapping. First press pick once, then automatic. Playlist header clipping fixed."
 }
