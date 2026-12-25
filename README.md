@@ -2,11 +2,13 @@
 
 Music library app with glass purple-red lyric UI. **No login, no setup** —
 paste a public Spotify playlist (or album/song) link and its songs appear
-in Lyrica, saved on-device. Tap **YT Music** on any track (or a playlist's
-**YT Music queue** / **Copy tracklist**) and Lyrica searches that exact
-song on YouTube Music, where it plays free (may have ads); Lyrica does
-not download it. 30-second previews and local MP3/audio files you add
-from your phone play inside Lyrica (offline, synced lyrics). Playlists
+in Lyrica, saved on-device. **Tap any song** and the FULL song opens
+outside Lyrica and plays free (may have ads); Lyrica does not download
+it. The small **30s** button plays a preview inside Lyrica, and local
+MP3/audio files you add from your phone play full inside Lyrica
+(offline). Lyrics move in sync, the theme color is adjustable, the
+sound wave moves to the beat, and playback speed/seek/volume are
+adjustable inside Lyrica. Playlists
 must be public (anyone with the link); Spotify's embed shows at most the
 first 100 songs, and Lyrica says so when that limit is hit.
 

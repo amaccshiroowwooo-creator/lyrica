@@ -1,13 +1,16 @@
-## Lyrica v1.0.5
+## Lyrica v1.0.6
 
-Download **Lyrica-1.0.5.apk** below, or update in-app: Setup → Check for Updates.
+Download **Lyrica-1.0.6.apk** below, or update in-app: Setup, then Check for Updates.
 
 ### What's new
-- **No more Spotify login / Client ID / developer dashboard** — that whole setup screen is gone.
-- **Paste a Spotify playlist link** (home screen or My Library) → **Import Playlist** → songs appear in Lyrica. Album and song links work too, plus share text, `spotify:` URIs, and `spotify.link` short links. There's a **Paste** button for your clipboard.
-- Playlist must be **public** (anyone with the link): in Spotify, playlist → ⋯ → Share → Copy link. Private playlists show a plain "make sure it's public" message.
-- Saved playlists can be **refreshed** (↻) and **deleted** (🗑); re-pasting the same link updates it and keeps your YT Music queue marks. Playlists/Liked Songs saved by earlier versions are kept.
-- Spotify's public embed shows at most the **first 100 songs** — Lyrica says so honestly when a playlist hits that limit.
-- Everything else stays: **▶ YT Music** per song, **Copy tracklist**, **YT Music queue**, 30s previews, local MP3 full playback + synced lyrics.
+- **Tap a song = FULL song** by default. The full song opens outside Lyrica and plays free (may have ads). The small **30s** button on each song plays a preview inside Lyrica instead. You can switch the tap behavior in Setup.
+- **Lyrics move**: synced lyrics auto-scroll and highlight the current line. Local music files sync exactly and tapping a lyric line seeks the song. While a full song plays outside Lyrica, lyrics keep moving in Lyrica with Pause, Restart, and -2s/+2s sync controls (approximate; tap Restart when the song actually starts).
+- **Adjustable color**: pick a theme swatch or use the custom color slider in Setup. The whole app recolors live.
+- **Sound wave moves to the beat** in the player while music plays in Lyrica, and pulses with the lyrics timer during full-song playback.
+- **Adjustable playback**: speed (0.5x to 2x), draggable seek bar, -10s/+10s, and volume/mute for playback inside Lyrica. Speed also adjusts the lyrics sync timer.
+- **Professional redesign**: cleaner layout, spacing and typography, grouped settings, and a custom designed icon set — no emojis anywhere.
+- Paste a public Spotify playlist/album/song link to import (no login). Spotify's public embed shows at most the first 100 songs. Local music files play full inside Lyrica.
 
-Installs over v1.0.4 (same signer), saved library kept. Old login tokens are wiped.
+Lyrica does not download songs and does not block ads; full songs play in the official external player.
+
+Installs over v1.0.5 (same signer), saved library and settings kept.
