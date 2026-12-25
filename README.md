@@ -4,8 +4,11 @@ Music library app with glass purple-red lyric UI. Imports your Spotify
 playlists + Liked Songs INTO Lyrica (metadata + cover art, cached
 on-device) and plays 30-second previews in-app — it never opens the
 Spotify app. Spotify does not allow any app to copy full songs out, so
-full songs come from local MP3/audio files you add from your phone
-(full playback, offline, synced lyrics).
+for the full song tap **YT Music** on any track (or a playlist's
+**YT Music queue** / **Copy tracklist**): Lyrica searches that exact
+song on YouTube Music, where it plays free (may have ads); Lyrica does
+not download it. Local MP3/audio files you add from your phone play
+full inside Lyrica (offline, synced lyrics).
 
 In-app updates: Setup -> Check for Updates. Published here in
 `update/` (version.json + base64 apk.partNN chunks, public, no token);

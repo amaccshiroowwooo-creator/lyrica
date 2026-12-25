@@ -1,12 +1,12 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
-  "file": "Lyrica-1.0.3.apk",
-  "size": 733901,
-  "sha256": "7acc7edf036ef99b1c9d93af0c1160a279f8a780c2b6394cb3e6c67237fa0a0e",
+  "version": "1.0.4",
+  "versionCode": 5,
+  "file": "Lyrica-1.0.4.apk",
+  "size": 737997,
+  "sha256": "82cad1b659253870a163d7923477706b3005bbd6c6c1737f681e2e7d697b7401",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "Spotify 403 fix: exact error shown + allowlist fix steps + Reconnect. Fully responsive any screen size."
+  "notes": "YT Music: search any playlist song on YouTube Music for the full song (free), Copy tracklist, YT Music queue with progress. No downloading."
 }
