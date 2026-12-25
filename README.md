@@ -11,3 +11,8 @@ In-app updates: Setup -> Check for Updates. Published here in
 `update/` (version.json + base64 apk.partNN chunks, public, no token);
 the app verifies size + SHA-256 before opening the installer. When
 nothing is playing the app shows an honest empty state — no fake track.
+
+Every version is published both ways: the in-app update manifest above
+AND a GitHub Release (tag `v<version>`, APK as downloadable asset,
+notes from `RELEASE_NOTES.md`), created automatically by
+`.github/workflows/release.yml` on each push to main.
