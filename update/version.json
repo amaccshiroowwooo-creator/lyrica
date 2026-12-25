@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
-  "versionCode": 2,
-  "file": "Lyrica-1.0.1.apk",
-  "size": 721613,
-  "sha256": "245fa6482cd21a5ffec135e3eedb2c98035ae833ad727a825c69c34d1ac9b332",
+  "version": "1.0.2",
+  "versionCode": 3,
+  "file": "Lyrica-1.0.2.apk",
+  "size": 733901,
+  "sha256": "5ecf6678dc3ce7dc86415b044440042797d206897a488312c292638c9b6bac59",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "Empty state when nothing playing + in-app updater"
+  "notes": "Login loop fixed + import Spotify library into Lyrica (previews) + local music files play full. Never opens Spotify."
 }
