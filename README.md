@@ -1,16 +1,23 @@
 # Lyrica
 
-Music library app with glass purple-red lyric UI. **No login, no setup** —
-paste a public Spotify playlist (or album/song) link and its songs appear
-in Lyrica, saved on-device. **Tap any song** and the FULL song opens
-outside Lyrica and plays free (may have ads); Lyrica does not download
-it. The small **30s** button plays a preview inside Lyrica, and local
+Music library app with a glass lyric UI. **No login, no setup** — paste a
+public Spotify playlist (or album/song) link and its songs appear in
+Lyrica, saved on-device. **Press any song and stay on the lyrics
+screen:** the full song plays inside Lyrica in a small floating player
+(free, may have ads); Lyrica does not download it. The first time for a
+song, tap the first result once in the compact picker sheet — after
+that, pressing the song plays it automatically with moving lyrics.
+The small **30s** button plays a preview inside Lyrica, and local
 MP3/audio files you add from your phone play full inside Lyrica
-(offline). Lyrics move in sync, the theme color is adjustable, the
-sound wave moves to the beat, and playback speed/seek/volume are
-adjustable inside Lyrica. Playlists
-must be public (anyone with the link); Spotify's embed shows at most the
-first 100 songs, and Lyrica says so when that limit is hit.
+(offline).
+
+Also inside: search your whole library, Favorites (heart any song),
+Recently Played, fullscreen lyrics focus mode with adjustable text
+size, offline lyrics cache, sleep timer, auto-next queue playback,
+adjustable theme color, beat waveform, and adjustable
+speed/seek/volume. Playlists must be public (anyone with the link);
+Spotify's embed shows at most the first 100 songs, and Lyrica says so
+when that limit is hit.
 
 In-app updates: Setup -> Check for Updates. Published here in
 `update/` (version.json + base64 apk.partNN chunks, public, no token);

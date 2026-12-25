@@ -1,12 +1,12 @@
 {
-  "version": "1.0.6",
-  "versionCode": 7,
-  "file": "Lyrica-1.0.6.apk",
-  "size": 746189,
-  "sha256": "db5c4ec8c1c47ecd4d7e73401ccfa479facf8160e544b3e4b342da555f13585f",
+  "version": "1.0.7",
+  "versionCode": 8,
+  "file": "Lyrica-1.0.7.apk",
+  "size": 766669,
+  "sha256": "71108fa41bf4597a10dc0be9bc897703b75b5a0bf0346a1d12b92fe6143c9835",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "Tap a song = FULL song. Moving lyrics, adjustable color, beat waveform, adjustable playback, professional redesign with custom icons."
+  "notes": "Full songs now play inside Lyrica on the lyrics screen: first press pick once, then automatic mini player. Demo no-audio trap fixed. New: library search, Favorites, Recently Played, lyrics focus mode + text size, lyrics cache, sleep timer, auto-next."
 }
