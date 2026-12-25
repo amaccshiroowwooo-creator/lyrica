@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
-  "versionCode": 12,
-  "file": "Lyrica-1.2.0.apk",
-  "size": 803533,
-  "sha256": "0cc0857faac969e7784cb1bae99ea3d99f5bd86c0614f7badc9284e3de5aa5c2",
+  "version": "1.2.1",
+  "versionCode": 13,
+  "file": "Lyrica-1.2.1.apk",
+  "size": 819917,
+  "sha256": "853c37fc6533924c79f06ed264e9cf04d4e376efe420f107c8aa1ece03a4d9e4",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "Downloads: convert your own local media to audio/MP4 and download direct media files you are authorized to download. Queue, background progress, pause/cancel/retry, history."
+  "notes": "Online downloader: preview direct media or your own unencrypted HLS link, paste/share intake, speed/time left, Wi-Fi only. Local conversion unchanged."
 }
