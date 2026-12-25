@@ -1,12 +1,12 @@
 {
-  "version": "1.0.9",
-  "versionCode": 10,
-  "file": "Lyrica-1.0.9.apk",
-  "size": 770765,
-  "sha256": "f6e8ae1d1a2dd36845aff17081b8378541ab92adf527edd7dd3de3e9316ed995",
+  "version": "1.1.0",
+  "versionCode": 11,
+  "file": "Lyrica-1.1.0.apk",
+  "size": 774861,
+  "sha256": "f2d9f3c69505371e252368df725be8694f82a59e111a348964b109e15bf58b08",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "Audio-first: tiny 168x95 mini player, smaller picker sheet with no clipped buttons, and Prepare playlist to match every song upfront so presses play instantly with lyrics."
+  "notes": "Audio fix: real embed origin, bigger 240x135 mini player, autoplay watchdog with tap-play prompt, visible Loading/Playing/Error status, Setup Test audio."
 }

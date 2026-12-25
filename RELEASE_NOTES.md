@@ -1,13 +1,14 @@
-## Lyrica v1.0.9
+## Lyrica v1.1.0
 
-Download **Lyrica-1.0.9.apk** below, or update in-app: Setup, then Check for Updates.
+Download **Lyrica-1.1.0.apk** below, or update in-app: Setup, then Check for Updates.
 
-### Audio-first player + Prepare playlist
-- **Tiny player, lyrics dominant:** after you pick a song once, it shrinks to a small 168x95 mini player in the corner (draggable, Expand / Change / Close). The picker sheet is smaller too — max 48% of the screen in portrait, 62% in landscape — and its buttons no longer clip.
-- **Prepare playlist (new):** open a playlist and tap **Prepare playlist**. Lyrica walks through every song that is not matched yet — "Prepare 3 of 55 — tap first result" — one tap each, with Skip and Stop. No song blasts while preparing. When it finishes, every prepared song plays automatically on press, straight to the tiny player with lyrics, no picker.
-- Prepare resumes where you left off: already-matched songs are skipped, so stopping halfway loses nothing.
-- Cached songs were already instant and stay instant: press, tiny player, audio, lyrics.
+### Audio fix — no more silent failure
+- **Real embed origin:** the full-song player now loads with a real youtube.com base/origin instead of a fake local origin that could break embed config and autoplay.
+- **Bigger mini player:** 240x135 embed area in the corner (was 168x95, below the official minimum class), draggable, lyrics stay dominant.
+- **Autoplay watchdog:** if the song is not playing within 4 seconds, the player expands with a clear "Tap play to start audio" prompt. Once playing, it shrinks back to the mini player by itself.
+- **Visible status:** the player strip shows Loading / Playing / Paused / Error with the error code, so a screenshot shows exactly what happened.
+- **Setup > Test audio:** plays a short test tone so you can check device audio separately from the song player.
 
-Lyrica does not download songs, extract streams, or block ads; full songs play in the official embed player inside Lyrica and may have ads. Prepare caches the match for each song upfront instead of downloading the playlist.
+Lyrica does not download songs, extract streams, or block ads; full songs play in the official embed player inside Lyrica and may have ads.
 
-Installs over v1.0.8 (same signer), saved library, settings, and remembered song picks kept.
+Installs over v1.0.9 (same signer), saved library, settings, and remembered song picks kept.
