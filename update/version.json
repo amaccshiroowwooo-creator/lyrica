@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0",
-  "versionCode": 11,
-  "file": "Lyrica-1.1.0.apk",
-  "size": 774861,
-  "sha256": "f2d9f3c69505371e252368df725be8694f82a59e111a348964b109e15bf58b08",
+  "version": "1.2.0",
+  "versionCode": 12,
+  "file": "Lyrica-1.2.0.apk",
+  "size": 803533,
+  "sha256": "0cc0857faac969e7784cb1bae99ea3d99f5bd86c0614f7badc9284e3de5aa5c2",
   "chunkSize": 6291456,
   "chunks": [
     "update/apk.part00"
   ],
-  "notes": "Audio fix: real embed origin, bigger 240x135 mini player, autoplay watchdog with tap-play prompt, visible Loading/Playing/Error status, Setup Test audio."
+  "notes": "Downloads: convert your own local media to audio/MP4 and download direct media files you are authorized to download. Queue, background progress, pause/cancel/retry, history."
 }

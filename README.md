@@ -19,6 +19,12 @@ speed/seek/volume. Playlists must be public (anyone with the link);
 Spotify's embed shows at most the first 100 songs, and Lyrica says so
 when that limit is hit.
 
+**Downloads:** convert your own local media to audio (MP3 if the
+device has a native MP3 encoder, otherwise M4A) or MP4, and download
+direct media files you own or are authorized to download, with a
+persisted queue, background progress, and history. Platform page
+links are not supported.
+
 In-app updates: Setup -> Check for Updates. Published here in
 `update/` (version.json + base64 apk.partNN chunks, public, no token);
 the app verifies size + SHA-256 before opening the installer. When

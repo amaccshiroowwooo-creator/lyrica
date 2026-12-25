@@ -1,14 +1,12 @@
-## Lyrica v1.1.0
+## Lyrica v1.2.0
 
-Download **Lyrica-1.1.0.apk** below, or update in-app: Setup, then Check for Updates.
+Download **Lyrica-1.2.0.apk** below, or update in-app: Setup, then Check for Updates.
 
-### Audio fix — no more silent failure
-- **Real embed origin:** the full-song player now loads with a real youtube.com base/origin instead of a fake local origin that could break embed config and autoplay.
-- **Bigger mini player:** 240x135 embed area in the corner (was 168x95, below the official minimum class), draggable, lyrics stay dominant.
-- **Autoplay watchdog:** if the song is not playing within 4 seconds, the player expands with a clear "Tap play to start audio" prompt. Once playing, it shrinks back to the mini player by itself.
-- **Visible status:** the player strip shows Loading / Playing / Paused / Error with the error code, so a screenshot shows exactly what happened.
-- **Setup > Test audio:** plays a short test tone so you can check device audio separately from the song player.
+### Downloads — authorized media module
+- **Local conversion first:** pick your own local media files and convert video to audio (MP3 when this device has a native MP3 encoder, otherwise honestly labeled M4A), or local media to MP4. Audio quality 128/192/320 kbps; video Original/720p/480p/360p, remuxed without re-encoding when possible to preserve quality.
+- **Direct media links:** paste direct media file links you own or are authorized to download (one per line for batch). Platform page links are rejected. Downloads resume with Range after interruption.
+- **Queue and background:** up to 2 at once, persisted queue/history, pause/resume/cancel/retry, foreground progress notification and completion notification.
+- **History and files:** play audio into your local library, share, save to Downloads/Lyrica, delete, clear history. Metadata and thumbnail shown where available.
+- Native Android codecs only (MediaExtractor/MediaCodec/MediaMuxer). No stream extraction, no DRM or access-control bypass, no ad-blocking.
 
-Lyrica does not download songs, extract streams, or block ads; full songs play in the official embed player inside Lyrica and may have ads.
-
-Installs over v1.0.9 (same signer), saved library, settings, and remembered song picks kept.
+Installs over v1.1.0 (same signer), saved library, settings, and remembered song picks kept.
